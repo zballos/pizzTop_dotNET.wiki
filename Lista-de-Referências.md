@@ -19,6 +19,8 @@
 		- {Projeto}.Domain
 	2. CrossCutting.IoC
 		- Ninject (v3.2.2)
+		- CommonServiceLocator.NinjectAdapter.Unofficial (v3.2.2)
+		- CommonServiceLocator (v1.3.0)
 		- {Projeto}.Domain
 		- {Projeto}.Infra.Data
 		- {Projeto}.Application

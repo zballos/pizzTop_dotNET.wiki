@@ -1,11 +1,13 @@
 ### Organização
 0. Presentation
 	1. MVC
-		- Ninject (v3.2.2)
 		- EntityFramework (v6)
 		- EntityFramework.SqlServer
 		- {Projeto}.Application
-		- Ninject.Mvc5 (v3.2.0) 
+		- Ninject.MVC5.3.2.1
+		- Ninject.3.2.0
+		- Ninject.Web.Common.3.2.0
+		- Ninject.Web.Common.WebHost.3.2.0
 1. Services
 2. Application
 3. Domain
